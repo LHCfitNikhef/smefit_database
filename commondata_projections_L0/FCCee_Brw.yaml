@@ -1,5 +1,5 @@
 dataset_name: FCCee_Brw
-description: W leptonic branching ratios (first, second and third generation) with FCC-ee Feasibility Study uncertainties. It combines data from the WW (161 GeV) and Zh (240 GeV) runs.
+description: W leptonic branching ratios (first, second and third generation) with FCC-ee Feasibility Study uncertainties. It combines data from the WW (161 GeV) and Zh (240 GeV) runs, hence the total luminosity adds up to 19200 (161 GeV) + 10800 (240 GeV) = 30000 fb-1'
 arxiv: https://repository.cern/records/n2emg-43f06
 location: Table 6
 luminosity: 30000
